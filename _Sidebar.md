@@ -3,7 +3,7 @@
 ## Team
 
 - [Members](./Members)
-- [Rules](./Team-Rules)
+- [Convention](./Convention)
 - [Tech Stacks](./Tech-Stacks)
 
 ## Proposal
