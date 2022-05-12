@@ -46,7 +46,7 @@
 
 ```jsx
 $ git fetch origin
-$ git checkout -b signIn –-track origin/feature-user
+$ git checkout -b user_signIn –-track origin/feature
 
 // 작업 후
 
