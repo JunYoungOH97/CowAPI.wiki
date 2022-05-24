@@ -14,7 +14,7 @@
 | feature | 기능을 개발하는 브랜치 |
 - main : 제품 출시가 된 브랜치
 - dev: 다음 출시 버전을 개발하는 브랜치
-- feature: dev에서 파생하며 기능을 개발하는 브랜치
+- feature: dev에서 파생하며 기능을 개발하는 브랜치 (feature 이름을 가진 branch를 따로 두지 않는 전략으로 변경)
 
 # 커밋 메시지 규칙
 
@@ -46,16 +46,16 @@
 
 ```jsx
 $ git fetch origin
-$ git checkout -b user_signIn –-track origin/feature
+$ git checkout -b feature_user –-track origin/dev
 
 // 작업 후
 
 $ git add
 $ git commit
 
-$ git pull –-rebase origin feature-user
+$ git pull –-rebase origin dev
 
-$ git push origin singIn
+$ git push origin feature_user
 ```
 
 - 최대한 간결하게 유지
